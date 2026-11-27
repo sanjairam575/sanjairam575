@@ -1,7 +1,7 @@
 
-# Hey there, I'm Sanjai Ram 👋
+# Hey there, I'm Sanjai Ram G👋
 
-### 🚀 Aspiring Software Developer | Java | Web Development
+### 🚀 Aspiring Software Developer | Java | Spring Boot | APIs | MySQL | Web Development
 
 I'm passionate about building applications, solving problems, and learning new technologies.
 I enjoy turning ideas into real-world projects through code.
@@ -21,7 +21,7 @@ I enjoy turning ideas into real-world projects through code.
 ### 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,html,css,bootstrap,mysql,spring,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=java,html,css,bootstrap,mysql,spring,git,github,vscode,javascript,angular," />
 </p>
 
 ---
